@@ -1,1 +1,1 @@
-# mediscan
+github: [Shpota]
